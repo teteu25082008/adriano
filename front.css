@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil Profissional - Gabriel mateus</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="perfil">
+
+        <h1>Gabriel mateus</h1>
+
+        <h2>Desenvolvedora de Sistemas</h2>
+
+        <p class="descricao">
+            Sou estudante de Desenvolvimento de Sistemas e estou aprendendo
+            HTML, CSS, JavaScript e lógica de programação, e tenho interesse
+            em SQL.
+        </p>
+
+        <h3>Minhas habilidades</h3>
+
+        <ul class="habilidades">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>BANCO DE DADOS</li>
+            <li>Lógica de Programação</li>
+        </ul>
+
+        <h3>Contato</h3>
+
+        <div class="contato">
+            <p>.E-MAIL: bielmcordeiro@gmail.com</p>
+            <p>.CIDADE: Belo Horizonte - MG</p>
+            <p>.TELEFONE: (31) 991770271</p>
+        </div>
+
+        <a class="botao" href="bielmcordeiro@gmail.com">
+            Entrar em contato
+        </a>
+
+    </div>
+
+body {
+    background-color: #000000;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 40px;
+}
+
+.perfil {
+    width: 500px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: white;
+    border: 2px solid #494646;
+    border-radius: 15px;
+}
+
+h1 {
+    color: #000000;
+    font-size: 32px;
+    text-align: center;
+}
+
+h2 {
+    color: #000000;
+    font-size: 20px;
+    text-align: center;
+}
+
+.descricao {
+    color: #000000;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+h3 {
+    color: #000000;
+    font-size: 20px;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 8px;
+}
+
+.habilidades {
+    background-color: #a59d9d;
+    padding: 20px 40px;
+    border-radius: 8px;
+}
+
+.habilidades li {
+    margin: 10px 0;
+    color: #000000;
+}
+
+.contato {
+    color: #000000;
+    font-size: 16px;
+    background-color: #a59d9d;
+    padding: 20px 40px;
+    border-radius: 8px;
+}
+
+.botao {
+    display: inline-block;
+    background-color: #000000;
+    color: rgb(236, 0, 0);
+    padding: 12px 20px;
+    border: 1px solid #f8f5f5;
+    border-radius: 8px;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+.botao:hover {
+    background-color: #000000;
+    color: rgb(255, 255, 255);
+}
+
+</body>
+
+</html>
