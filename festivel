@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vibra Festival 2026</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="topo" id="inicio">
+        <div class="logo">VIBRA FESTIVAL</div>
+        <p>ATRAÇÃO PRINCIPAL.</p>
+    </header>
+
+    <nav class="menu">
+        <a href="#inicio">Início</a>
+        <a href="#atracoes">Atrações</a>
+        <a href="#informacoes">Informações</a>
+        <a href="#ingressos">Ingressos</a>
+    </nav>
+
+https://gkpb.com.br/181578/circuito-sertanejo-4-anos/
+
+
+
+    <main>
+        <section class="capa">
+            <img src="https://gkpb.com.br/181578/circuito-sertanejo-4-anos/"
+                 alt="Festival de música" class="imagem-capa">
+
+            <span class="selo">ÚLTIMOS<br>INGRESSOS</span>
+
+            <div class="texto-capa">
+                <p>EDIÇÃO ESPECIAL • 2026</p>
+                <h1>A música nos conecta.</h1>
+                <p>Dois dias de música e momentos inesquecíveis.</p>
+                <a class="botao-capa" href="#ingressos">Garanta seu lugar</a>
+            </div>
+        </section>
+
+        <section class="introducao">
+            <p>15 E 16 DE DEZEMBRO • BELO HORIZONTE – MG</p>
+            <h2>Viva essa experiência!</h2>
+            <p>Prepare-se para um festival cheio de música boa, encontros e muita energia.</p>
+        </section>
+
+        <section class="secao" id="atracoes">
+            <h2>Atrações confirmadas</h2>
+
+            <div class="cards">
+                <article class="card">
+                    <img src="https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=700&q=80" alt="Show">
+                    <h3>Lua Nova</h3>
+                    <p>Pop • 20hrs</p>
+                </article>
+
+                <article class="card">
+                    <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=700&q=80" alt="Festival">
+                    <h3>Som da Rua</h3>
+                    <p>Rock • 22hrs</p>
+                </article>
+
+                <article class="card">
+                    <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=700&q=80" alt="DJ">
+                    <h3>David Guetta </h3>
+                    <p>Eletrônica • 00:00hrs</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="faixa-destaque">
+            <div class="selo-edicao">FESTIVAL<br>2026</div>
+            <p>Essa edição vai ficar na memória!</p>
+        </section>
+
+        <section class="secao informacoes" id="informacoes">
+            <h2>Informações do evento</h2>
+
+            <p><strong>Data:</strong> 15 e 16 de dezembro de 2026</p>
+            <p><strong>Local:</strong> Belo Horizonte – MG</p>
+            <p><strong>Horário:</strong> A partir das 16h</p>
+
+            <h3>Regras do Evento</h3>
+
+            <div class="regras">
+                <p>Confira as regras para aproveitar o festival:</p>
+                <ul>
+                    <li>Apresente seu ingresso na entrada.</li>
+                    <li>Respeite os artistas e os participantes.</li>
+                    <li>Não entre com objetos perigosos.</li>
+                    <li>Cuide do espaço do evento.</li>
+                    <li>Siga as orientações da segurança.</li>
+                    <li>Em caso de emergência, procure a organização.</li>
+                </ul>
+                <p>Divirta-se com responsabilidade</p>
+            </div>
+        </section>
+
+        <section class="ingressos" id="ingressos">
+            <h2>Não fique de fora!</h2>
+            <p>Garanta seu ingresso para o Vibra Festival 2026.</p>
+            <a class="botao-ingresso" href="mailto:ingressos@vibrafestival.com">Comprar ingresso</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>VIBRA FESTIVAL 2026 • Música e conexão.</p>
+    </footer>
+
+    <a class="botao-fixo" href="#ingressos">Comprar ingresso ↗</a>
+
+</body>
+</html>
+
+body {
+    background-color:#bdbdbd !important;
+    color: black;
+    font-family: Arial;
+    margin: 0;
+}
+
+main {
+    background-color: #bdbdbd !important; 
+
+}
+
+header {
+    padding: 5px;
+    text-align: center;
+}
+
+.menu {
+    position: sticky;
+    top: 0;
+    background: #ff3d81;
+    padding: 5px;
+    text-align: center;
+    z-index: 5;
+}
+
+.menu a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+.capa {
+    position: relative;
+    padding: 100px 30px;
+    background: #292934;
+}
+
+.selo {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: red;
+    padding: 15px;
+    border-radius: 50%;
+    z-index: 2;
+}
+
+section {
+    padding: 30px;
+}
+
+.cards {
+    display: flex;
+    gap: 15px;
+}
+
+.card {
+    background: #292934;
+    padding: 15px;
+    flex: 1;
+}
+
+.card img {
+    width: 100%;
+}
+
+.faixa-destaque {
+    position: relative;
+    background: #ff3d81;
+    padding: 30px;
+}
+
+.selo-edicao {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    z-index: 3;
+    background: yellow;
+    color: black;
+    padding: 15px;
+}
+
+.regras {
+    background: #292934;
+    height: 120px;
+    overflow: auto;
+    padding: 15px;
+}
+
+.botao-fixo {
+    position: fixed;
+    bottom: 15px;
+    right: 15px;
+    background: yellow;
+    color: black;
+    padding: 12px;
+    text-decoration: none;
+}
+
+@media (max-width: 600px) {
+    .cards {
+        flex-direction: column;
+    }
+}
